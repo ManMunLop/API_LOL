@@ -24,7 +24,7 @@ public class CharacterService {
         return this.characterRepository.findById(id);
     }
 
-    //Dado un character lo persiste en base de datos
+    //Dado un character lo guarda en base de datos
     public Optional<Character> save(final Character character) {
         return Optional.of(this.characterRepository.save(character));
     }
