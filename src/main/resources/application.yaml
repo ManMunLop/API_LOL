@@ -1,0 +1,3 @@
+spring:
+  mongodb:
+    uri: mongodb://root:root@127.0.0.1:27017/league_of_legends?authSource=admin
