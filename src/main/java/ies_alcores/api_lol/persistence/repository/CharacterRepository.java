@@ -9,4 +9,7 @@ import java.util.List;
 public interface CharacterRepository extends MongoRepository<Character, String> {
     @Query("{'role.1':{$exists:true}}")
     List<Character> _findCharacterMultirole();
+
+    @Query("{role: \"Tank\"}")
+    List<Character> _findTank();
 }

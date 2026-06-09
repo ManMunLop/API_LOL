@@ -55,4 +55,9 @@ public class CharacterController {
         return ResponseEntity.ok(this.characterService.findCharacterMultirole());
     }
 
+    @GetMapping("/filter/tank")
+    public ResponseEntity<List<Character>> filterTank() {
+        return ResponseEntity.ok(this.characterService.findCharacterTank());
+     }
+
 }

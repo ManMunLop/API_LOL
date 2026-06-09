@@ -51,4 +51,8 @@ public class CharacterService {
         return this.characterRepository._findCharacterMultirole();
     }
 
+    public List<Character> findCharacterTank(){
+        return  this.characterRepository._findTank();
+    }
+
 }
